@@ -1,6 +1,6 @@
 # Public ChessPublisher distribution policy
 
-This is the public release repository, immutable GitHub ID **1520417193**. It may be renamed from ChessPublisher-Releases to ChessPublisher. It is not the native app source repository.
+This is the public release repository, immutable GitHub ID **1520417193**. The canonical repository is kbilyal/ChessPublisher (the migration from ChessPublisher-Releases is complete). It is not the native app source repository.
 
 - Accept only already verified, explicitly authorized macOS DMG release assets, SHA-256 files, public release notes and documentation.
 - Never commit, copy, mirror, tag or upload application source, Xcode projects, private test fixtures, signing keys, tokens or private tournament data here.
