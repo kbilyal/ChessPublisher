@@ -4,7 +4,7 @@
 
 ChessPublisher for macOS is a native Swift and SwiftUI tournament management application built by an arbiter for arbiters and organizers.
 
-[Official website](https://chess-publisher.org/) · [Tournament Hub](https://chess-publisher.org/tournaments) · [Download v1.3.6 (Build 24) Preview DMG](https://github.com/kbilyal/ChessPublisher-Releases/releases/download/macos-v1.3.6-b24/ChessPublisher-macOS-1.3.6-24.dmg) · [Release page](https://github.com/kbilyal/ChessPublisher-Releases/releases/tag/macos-v1.3.6-b24) · [Arbiter feedback](https://github.com/kbilyal/ChessPublisher-Releases/issues/1) · [ChessPublisher Web](https://chess-publisher.org/app/)
+[Official website](https://chess-publisher.org/) · [Tournament Hub](https://chess-publisher.org/tournaments) · [Download v1.3.6 (Build 24) Preview DMG](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b24/ChessPublisher-macOS-1.3.6-24.dmg) · [Release page](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.6-b24) · [Arbiter feedback](https://github.com/kbilyal/ChessPublisher/issues/1) · [ChessPublisher Web](https://chess-publisher.org/app/)
 
 ## Current preview release
 
@@ -13,22 +13,22 @@ ChessPublisher for macOS is a native Swift and SwiftUI tournament management app
 | Version / Build | **1.3.6 (Build 24)** — Apple Silicon Preview |
 | Platform | Apple Silicon (M-series), `arm64` |
 | Minimum OS | macOS 26.0 or later |
-| Download | [ChessPublisher-macOS-1.3.6-24.dmg](https://github.com/kbilyal/ChessPublisher-Releases/releases/download/macos-v1.3.6-b24/ChessPublisher-macOS-1.3.6-24.dmg) |
+| Download | [ChessPublisher-macOS-1.3.6-24.dmg](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b24/ChessPublisher-macOS-1.3.6-24.dmg) |
 | File size | `52,614,357` bytes (`50.2 MiB`) |
-| SHA-256 checksum | [ChessPublisher-macOS-1.3.6-24-SHA256.txt](https://github.com/kbilyal/ChessPublisher-Releases/releases/download/macos-v1.3.6-b24/ChessPublisher-macOS-1.3.6-24-SHA256.txt) (`06aaff972f64734bda9bc1ded79954b0fb898f0ec65776c117ab96a32ff86608`) |
+| SHA-256 checksum | [ChessPublisher-macOS-1.3.6-24-SHA256.txt](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b24/ChessPublisher-macOS-1.3.6-24-SHA256.txt) (`06aaff972f64734bda9bc1ded79954b0fb898f0ec65776c117ab96a32ff86608`) |
 | Signing / Notarization | **Ad-hoc signed preview (not Apple Developer ID signed or notarized)** |
 | Bundled pairing engines | Gacrux `1.12.66` and native `arm64` BBP `6.0.0` |
 | Automatic updates | Sparkle `2.11.1` framework integrated (live `appcast.xml` held until Developer ID signing is installed) |
 | Intel Mac version | Not announced |
 | FIDE endorsement | Not claimed |
 
-Previous preview releases remain preserved in [GitHub Releases](https://github.com/kbilyal/ChessPublisher-Releases/releases) (including [macos-v1.3.6-b22](https://github.com/kbilyal/ChessPublisher-Releases/releases/tag/macos-v1.3.6-b22), [macos-v1.3.3-b19](https://github.com/kbilyal/ChessPublisher-Releases/releases/tag/macos-v1.3.3-b19), [macos-v1.3.2-b18](https://github.com/kbilyal/ChessPublisher-Releases/releases/tag/macos-v1.3.2-b18), [macos-v1.3.1-b17](https://github.com/kbilyal/ChessPublisher-Releases/releases/tag/macos-v1.3.1-b17), [macos-v1.3.0-b16](https://github.com/kbilyal/ChessPublisher-Releases/releases/tag/macos-v1.3.0-b16), [macos-v1.3.0-b15](https://github.com/kbilyal/ChessPublisher-Releases/releases/tag/macos-v1.3.0-b15) and [macos-v1.3.0-b14](https://github.com/kbilyal/ChessPublisher-Releases/releases/tag/macos-v1.3.0-b14)). Windows and Linux desktop versions are historical, not active desktop development targets. The macOS distribution repository contains no native application source. [ChessPublisher Web](https://chess-publisher.org/app/) and [Tournament Hub](https://chess-publisher.org/tournaments) remain supported separately. The native macOS source remains private; public distribution uses verified release assets. No Windows installer is a macOS download.
+Previous preview releases remain preserved in [GitHub Releases](https://github.com/kbilyal/ChessPublisher/releases) (including [macos-v1.3.6-b22](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.6-b22), [macos-v1.3.3-b19](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.3-b19), [macos-v1.3.2-b18](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.2-b18), [macos-v1.3.1-b17](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.1-b17), [macos-v1.3.0-b16](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.0-b16), [macos-v1.3.0-b15](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.0-b15) and [macos-v1.3.0-b14](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.0-b14)). The macOS distribution repository contains no native application source. [ChessPublisher Web](https://chess-publisher.org/app/) and [Tournament Hub](https://chess-publisher.org/tournaments) remain supported separately. The native macOS source remains private; public distribution uses verified release assets.
 
 ## Installation & Gatekeeper instructions (preview build)
 
 Because this preview build is **ad-hoc signed and not notarized**, macOS Gatekeeper may block opening it on first launch.
 
-1. Download [ChessPublisher-macOS-1.3.6-24.dmg](https://github.com/kbilyal/ChessPublisher-Releases/releases/download/macos-v1.3.6-b24/ChessPublisher-macOS-1.3.6-24.dmg).
+1. Download [ChessPublisher-macOS-1.3.6-24.dmg](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b24/ChessPublisher-macOS-1.3.6-24.dmg).
 2. Verify the SHA-256 checksum in Terminal:
    ```bash
    shasum -a 256 ~/Downloads/ChessPublisher-macOS-1.3.6-24.dmg
@@ -75,6 +75,6 @@ Because this preview build is **ad-hoc signed and not notarized**, macOS Gatekee
 
 ## Arbiters and organizers: feedback
 
-We welcome real tournament scenarios, reproducible issues, and feedback in the [public feedback thread](https://github.com/kbilyal/ChessPublisher-Releases/issues/1). Avoid including confidential player data.
+We welcome real tournament scenarios, reproducible issues, and feedback in the [public feedback thread](https://github.com/kbilyal/ChessPublisher/issues/1). Avoid including confidential player data.
 
 **Project website:** https://chess-publisher.org/ · **Tournament Hub:** https://chess-publisher.org/tournaments
