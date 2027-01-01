@@ -18,7 +18,7 @@ The preview is ad-hoc signed, not Apple Developer ID signed or notarized. Manual
 - Export TRF reports, print A4 tournament documents, publish to Chess-Results or Tournament Hub, and prepare PGN skeletons for DGT broadcasts.
 - Work in a native macOS interface designed for tournament-day use.
 
-[macOS User Manual](https://chess-publisher.org/macos-user-manual.html) · [Report a reproducible issue or suggest an improvement](https://github.com/kbilyal/ChessPublisher/issues/3)
+[macOS User Manual](https://chess-publisher.org/macos-user-manual.html) · [Report a reproducible issue or suggest an improvement](https://github.com/kbilyal/ChessPublisher-Releases/issues/1)
 
 ## ChessPublisher Web & Tournament Hub
 
