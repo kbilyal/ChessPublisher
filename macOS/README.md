@@ -4,7 +4,7 @@
 
 ChessPublisher for macOS is a native Swift and SwiftUI tournament management application built by an arbiter for arbiters and organizers.
 
-[Official website](https://chess-publisher.org/) · [Tournament Hub](https://chess-publisher.org/tournaments) · [Download v1.3.6 (Build 24) Preview DMG](https://github.com/kbilyal/ChessPublisher-Releases/releases/download/macos-v1.3.6-b24/ChessPublisher-macOS-1.3.6-24.dmg) · [Release page](https://github.com/kbilyal/ChessPublisher-Releases/releases/tag/macos-v1.3.6-b24) · [Arbiter feedback](https://github.com/kbilyal/ChessPublisher/issues/3) · [ChessPublisher Web](https://chess-publisher.org/app/)
+[Official website](https://chess-publisher.org/) · [Tournament Hub](https://chess-publisher.org/tournaments) · [Download v1.3.6 (Build 24) Preview DMG](https://github.com/kbilyal/ChessPublisher-Releases/releases/download/macos-v1.3.6-b24/ChessPublisher-macOS-1.3.6-24.dmg) · [Release page](https://github.com/kbilyal/ChessPublisher-Releases/releases/tag/macos-v1.3.6-b24) · [Arbiter feedback](https://github.com/kbilyal/ChessPublisher-Releases/issues/1) · [ChessPublisher Web](https://chess-publisher.org/app/)
 
 ## Current preview release
 
@@ -75,6 +75,6 @@ Because this preview build is **ad-hoc signed and not notarized**, macOS Gatekee
 
 ## Arbiters and organizers: feedback
 
-We welcome real tournament scenarios, reproducible issues, and feedback in the [public feedback thread](https://github.com/kbilyal/ChessPublisher/issues/3). Avoid including confidential player data.
+We welcome real tournament scenarios, reproducible issues, and feedback in the [public feedback thread](https://github.com/kbilyal/ChessPublisher-Releases/issues/1). Avoid including confidential player data.
 
 **Project website:** https://chess-publisher.org/ · **Tournament Hub:** https://chess-publisher.org/tournaments
