@@ -5,9 +5,9 @@ The primary desktop product is the native Swift/SwiftUI application for **Apple 
 
 ## Download ChessPublisher for macOS
 
-**Current preview: 1.3.6 (Build 24)** · Apple Silicon · macOS 26 or later
+**Current preview: 1.3.6 (Build 26)** · Apple Silicon · macOS 26 or later
 
-[Download DMG](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b24/ChessPublisher-macOS-1.3.6-24.dmg) · [Release notes](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.6-b24) · [macOS release center](macOS/README.md) · [All releases](https://github.com/kbilyal/ChessPublisher/releases) · [SHA-256 checksum](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b24/ChessPublisher-macOS-1.3.6-24-SHA256.txt)
+[Download DMG](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b26/ChessPublisher-macOS-1.3.6-26.dmg) · [Release notes](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.6-b26) · [macOS release center](macOS/README.md) · [All releases](https://github.com/kbilyal/ChessPublisher/releases) · [SHA-256 checksum](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b26/ChessPublisher-macOS-1.3.6-26-SHA256.txt)
 
 The preview is ad-hoc signed, not Apple Developer ID signed or notarized. Manual download is required. No FIDE Technical Acceptance or Endorsement is claimed.
 
