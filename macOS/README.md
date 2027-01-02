@@ -4,41 +4,48 @@
 
 ChessPublisher for macOS is a native Swift and SwiftUI tournament management application built by an arbiter for arbiters and organizers.
 
-[Official website](https://chess-publisher.org/) · [Tournament Hub](https://chess-publisher.org/tournaments) · [Download v1.3.6 (Build 26) Preview DMG](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b26/ChessPublisher-macOS-1.3.6-26.dmg) · [Release page](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.6-b26) · [Arbiter feedback](https://github.com/kbilyal/ChessPublisher/issues/1) · [ChessPublisher Web](https://chess-publisher.org/app/)
+[Official website](https://chess-publisher.org/) · [Tournament Hub](https://chess-publisher.org/tournaments) · [Download v1.3.6 (Build 27) Preview DMG](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b27/ChessPublisher-macOS-1.3.6-27.dmg) · [Release page](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.6-b27) · [Arbiter feedback](https://github.com/kbilyal/ChessPublisher/issues/1) · [ChessPublisher Web](https://chess-publisher.org/app/)
 
 ## Current preview release
 
 | Item | Details |
 | --- | --- |
-| Version / Build | **1.3.6 (Build 26)** — Apple Silicon Preview |
+| Version / Build | **1.3.6 (Build 27)** — Apple Silicon Preview |
 | Platform | Apple Silicon (M-series), `arm64` |
 | Minimum OS | macOS 26.0 or later |
-| Download | [ChessPublisher-macOS-1.3.6-26.dmg](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b26/ChessPublisher-macOS-1.3.6-26.dmg) |
-| File size | `54,683,429` bytes (`52.2 MiB`) |
-| SHA-256 checksum | [ChessPublisher-macOS-1.3.6-26-SHA256.txt](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b26/ChessPublisher-macOS-1.3.6-26-SHA256.txt) (`c78c0cebf7c6c9d798cb5c7f6a4d8b6d60cb0fa8a6059667694d4ed5c4a99a62`) |
+| Download | [ChessPublisher-macOS-1.3.6-27.dmg](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b27/ChessPublisher-macOS-1.3.6-27.dmg) |
+| File size | `55,052,877` bytes (`52.5 MiB`) |
+| SHA-256 checksum | [ChessPublisher-macOS-1.3.6-27-SHA256.txt](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b27/ChessPublisher-macOS-1.3.6-27-SHA256.txt) (`af223fedf1060b6b2e59c9edd21903eb9f79b3e54882da498991f0dab9469add`) |
 | Signing / Notarization | **Ad-hoc signed preview (not Apple Developer ID signed or notarized)** |
 | Bundled pairing engines | Gacrux `1.12.66` and native `arm64` BBP `6.0.0` |
 | Automatic updates | Sparkle `2.11.1` framework integrated (live `appcast.xml` held until Developer ID signing is installed) |
 | Intel Mac version | Not announced |
 | FIDE endorsement | Not claimed |
 
-Previous preview releases remain preserved in [GitHub Releases](https://github.com/kbilyal/ChessPublisher/releases) (including [macos-v1.3.6-b24](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.6-b24), [macos-v1.3.6-b22](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.6-b22), [macos-v1.3.3-b19](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.3-b19), [macos-v1.3.2-b18](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.2-b18), [macos-v1.3.1-b17](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.1-b17), [macos-v1.3.0-b16](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.0-b16), [macos-v1.3.0-b15](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.0-b15) and [macos-v1.3.0-b14](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.0-b14)). The macOS distribution repository contains no native application source. [ChessPublisher Web](https://chess-publisher.org/app/) and [Tournament Hub](https://chess-publisher.org/tournaments) remain supported separately. The native macOS source remains private; public distribution uses verified release assets.
+Previous preview releases remain preserved in [GitHub Releases](https://github.com/kbilyal/ChessPublisher/releases) (including [macos-v1.3.6-b26](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.6-b26), [macos-v1.3.6-b24](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.6-b24), [macos-v1.3.6-b22](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.6-b22), [macos-v1.3.3-b19](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.3-b19), [macos-v1.3.2-b18](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.2-b18), [macos-v1.3.1-b17](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.1-b17), [macos-v1.3.0-b16](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.0-b16), [macos-v1.3.0-b15](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.0-b15) and [macos-v1.3.0-b14](https://github.com/kbilyal/ChessPublisher/releases/tag/macos-v1.3.0-b14)). The macOS distribution repository contains no native application source. [ChessPublisher Web](https://chess-publisher.org/app/) and [Tournament Hub](https://chess-publisher.org/tournaments) remain supported separately. The native macOS source remains private; public distribution uses verified release assets.
 
 ## Installation & Gatekeeper instructions (preview build)
 
 Because this preview build is **ad-hoc signed and not notarized**, macOS Gatekeeper may block opening it on first launch.
 
-1. Download [ChessPublisher-macOS-1.3.6-26.dmg](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b26/ChessPublisher-macOS-1.3.6-26.dmg).
+1. Download [ChessPublisher-macOS-1.3.6-27.dmg](https://github.com/kbilyal/ChessPublisher/releases/download/macos-v1.3.6-b27/ChessPublisher-macOS-1.3.6-27.dmg).
 2. Verify the SHA-256 checksum in Terminal:
    ```bash
-   shasum -a 256 ~/Downloads/ChessPublisher-macOS-1.3.6-26.dmg
+   shasum -a 256 ~/Downloads/ChessPublisher-macOS-1.3.6-27.dmg
    ```
-   Expected value: `c78c0cebf7c6c9d798cb5c7f6a4d8b6d60cb0fa8a6059667694d4ed5c4a99a62`
+   Expected value: `af223fedf1060b6b2e59c9edd21903eb9f79b3e54882da498991f0dab9469add`
 3. Open the DMG and drag **ChessPublisher.app** into **Applications**.
 4. Right-click (Control-click) **ChessPublisher.app** in **Applications** → **Open** → **Open**.  
    If macOS still blocks launch, open **System Settings → Privacy & Security**, scroll to the blocked notice for ChessPublisher, and click **Open Anyway**.
 
-## What’s new in 1.3.6 (Build 26)
+## What’s new in 1.3.6 (Build 27)
+
+- Choose **View → Appearance → System, Light or Dark** in either workspace. System follows macOS.
+- Import team rosters from Excel or CSV and reuse tournament settings with presets.
+- Use additional team scoring options, board prizes, lineup sheets and result slips.
+- Improved handling of tied teams in Chess-Results exports and retries when publishing to Tournament Hub.
+
+## Included from 1.3.6 (Build 26)
 
 - Combined Individual and Team preview in one Apple Silicon app. Team tournaments keep separate `.cpteam` files.
 - File → Save stays available while a team tournament is open and writes unsaved Setup, Tie-Breaks, Schedule and Pin Board edits.
